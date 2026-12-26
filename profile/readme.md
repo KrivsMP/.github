@@ -1,5 +1,5 @@
 <div align="center">
-	<img src="../assets/icons/docs.jpg" width="240" alt="KrivsMP" />
+	<img src="../assets/images/preview.jpg" width="240" alt="KrivsMP" />
 	<h1>KrivsMP</h1>
 </div>
 
